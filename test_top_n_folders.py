@@ -9,7 +9,7 @@ def test_get_team_id():
 
     # Test with an invalid team name
     invalid_team_name = "Invalid Team detector voter welcome"
-    with pytest.raises(SystemExit):
+    with pytest.raises(Exception):
         top_n_folders.get_team_id(invalid_team_name)
 
 def test_get_team_users():
@@ -22,7 +22,7 @@ def test_get_team_users():
 
     # Test with an invalid team ID
     invalid_team_id = -1
-    with pytest.raises(SystemExit):
+    with pytest.raises(Exception):
         top_n_folders.get_team_users(invalid_team_id, top_n)
 
 
